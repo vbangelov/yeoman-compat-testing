@@ -6,5 +6,3 @@
 3. npm link
 4. Then run with: npx -y -p yo@<version> -- yo generator-gen6-mjs
 5. npm unlink -g generator-gen6-mjs
-
-## Results
