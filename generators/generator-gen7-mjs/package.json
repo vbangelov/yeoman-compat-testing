@@ -1,0 +1,13 @@
+{
+  "name": "generator-gen7-mjs",
+  "version": "1.0.0",
+  "keywords": [
+    "yeoman-generator"
+  ],
+  "files": [
+    "generators/app"
+  ],
+  "dependencies": {
+    "yeoman-generator": "^7.0.0"
+  }
+}

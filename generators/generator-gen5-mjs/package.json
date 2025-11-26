@@ -1,0 +1,9 @@
+{
+  "name": "generator-gen5-mjs",
+  "version": "1.0.0",
+  "keywords": ["yeoman-generator"],
+  "files": ["generators/app"],
+  "dependencies": {
+    "yeoman-generator": "^5.0.0"
+  }
+}

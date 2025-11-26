@@ -1,0 +1,13 @@
+{
+  "name": "generator-gen6-cjs",
+  "version": "1.0.0",
+  "keywords": [
+    "yeoman-generator"
+  ],
+  "files": [
+    "generators/app"
+  ],
+  "dependencies": {
+    "yeoman-generator": "^6.0.0"
+  }
+}
